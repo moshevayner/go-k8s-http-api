@@ -1,6 +1,8 @@
 module github.com/moshevayner/go-k8s-http-api-interface
 
-go 1.26.3
+go 1.27.4
+
+toolchain go1.27.0
 
 require (
 	k8s.io/api v0.37.4
