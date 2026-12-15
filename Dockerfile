@@ -1,5 +1,5 @@
 # Build the api binary
-FROM golang:1.26 as builder
+FROM golang:1.27 as builder
 ARG TARGETOS
 ARG TARGETARCH
 
